@@ -1,0 +1,18 @@
+
+.home{
+    position: relative;
+    height: 100vh;
+    margin: 0 24px;
+}
+.home .logo{
+    margin: 120px 0 60px;
+    height: 100px;
+}
+
+.home .info{
+    text-align: left;
+}
+
+.home .info .info__input + .info__input{
+    margin-top: 44px;
+}
